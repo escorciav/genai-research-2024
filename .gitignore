@@ -1,3 +1,18 @@
+# Repos
+stable-diffusion
+# https://github.com/compvis/stable-diffusion
+latent-diffusion
+# Model zoo
+# https://github.com/CompVis/latent-diffusion?tab=readme-ov-file#model-zoo
+# COCO eval issues
+# https://github.com/CompVis/latent-diffusion/issues/88
+# https://github.com/CompVis/latent-diffusion/issues/90
+# https://github.com/search?q=repo%3ACompVis%2Flatent-diffusion%20coco&type=code
+
+# Models
+*.ckpt
+*.pth
+
 # By default any image is ignored. Thus users must force their additions
 *.png
 *.gif
