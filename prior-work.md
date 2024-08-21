@@ -49,9 +49,43 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
     - [pdf](https://arxiv.org/pdf/2312.02246)
     - Comments: TODO
 
+[Go to top](./prior-work.md)
+
 ## Tier 2: Victor's interest 💡
 
-- [Link to Victor's interest](./prior-work.md)
+1. [DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation](https://dreambooth.github.io/)
+
+2. [Orthogonal Adaptation for Modular Customization of Diffusion Models](https://ryanpo.com/ortha/)
+    - Authors: Ryan Po1, Guandao Yang1, Kfir Aberman2, Gordon Wetzstein
+    - Orgs: Stanford University, Snap Research
+
+3. [HyperDreamBooth: HyperNetworks for Fast Personalization of Text-to-Image Models](https://hyperdreambooth.github.io/)
+    - Authors: Nataniel Ruiz, Yuanzhen Li, Varun Jampani, Wei Wei, Tingbo Hou, Yael Pritch, Neal Wadhwa, Michael Rubinstein, Kfir Aberman
+    - Orgs: Google Research
+
+1. [TODO](StyleDrop: Text-To-Image Generation in Any Style)
+    - Authors: Kihyuk Sohn, Nataniel Ruiz, Kimin Lee, Daniel Castro Chin, Irina Blok, Huiwen Chang, Jarred Barber, Lu Jiang, Glenn Entis, Yuanzhen Li, Yuan Hao, Irfan Essa, Michael Rubinstein, Dilip Krishnan
+    - Orgs: Google Research
+
+1. [ZipLoRA: Any Subject in Any Style by Effectively Merging LoRAs]([https://hyperdreambooth.github.io/](https://ziplora.github.io/))
+    - Authors: Viraj Shah, Nataniel Ruiz, Forrester Cole, Erika Lu, Svetlana Lazebnik, Yuanzhen Li, Varun Jampani
+    - Orgs: Google Research, UIUC
+
+1. [RB-Modulation: Training-Free Personalization of Diffusion Models using Stochastic Optimal Control](https://rb-modulation.github.io/)
+    - Authors: Litu Rout, Yujia Chen, Nataniel Ruiz, Abhishek Kumar, Constantine Caramanis, Sanjay Shakkottai, Wen-Sheng Chu
+    - Orgs: UT-Austin, Google, Google DeepMind
+
+1. [Reall-Fill](https://realfill.github.io/)
+    - Authors: Luming Tang, Nataniel Ruiz, Qinghao Chu, Yuanzhen Li, Aleksander Holynski, David E. Jacobs, Bharath Hariharan, Yael Pritch, Neal Wadhwa, Kfir Aberman, Michael Rubinstein
+    - Orgs: Google Research, Cornell University
+
+---
+
+1. [TODO](https://hyperdreambooth.github.io/)
+    - Authors:
+    - Orgs: 
+
+[Go to top](./prior-work.md)
 
 ## Tier H: Diffusion models get up to speed 🚀
 
@@ -66,8 +100,9 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 - [Step-by-Step Diffusion: An Elementary Tutorial](https://arxiv.org/abs/2406.08929)
 
-- Cookie cutter videos
-    - [How I Understand Diffusion Models](https://www.youtube.com/watch?v=i2qSxMVeVLI), by Jia-Bin Huang
+### Cookie cutter videos & posts
+
+- [How I Understand Diffusion Models](https://www.youtube.com/watch?v=i2qSxMVeVLI), by Jia-Bin Huang
 
 - [Diffusion blog posts saga](https://sander.ai/posts/), by Sander Dieleman.
     1. [Diffusion models are autoencoders](https://sander.ai/2022/01/31/diffusion.html)
@@ -80,6 +115,8 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
     - [Diffusion-based deep generative models](https://jmtomczak.github.io/blog/10/10_ddgms_lvm_p2.html), by Jakub M. Tomczak.
     - [Score-based Models](http://yang-song.net/blog/2021/score/), by Yang Song.
 
+### Tutorials & dense didactic material
+
 - [Illustrated Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/)
     - Authors: Jay Alammar
 
@@ -88,6 +125,12 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 - [Tutorial on Diffusion Models for Imaging and Vision](https://arxiv.org/abs/2403.18103)
     - Authors: Stanley H. Chan
+
+[Go to top](./prior-work.md)
+
+### Surveys
+
+1. [State of the Art on Diffusion Models for Visual Computing](https://arxiv.org/abs/2310.07204)
 
 ## Tier U: Uncategorized 📥
 
