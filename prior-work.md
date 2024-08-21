@@ -51,9 +51,17 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 [Go to top](./prior-work.md)
 
+---
+
+1. [TODO](https://hyperdreambooth.github.io/)
+    - Authors:
+    - Orgs: 
+
 ## Tier 2: Victor's interest 💡
 
 1. [DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation](https://dreambooth.github.io/)
+    - Authors: Nataniel Ruiz, Yuanzhen Li, Varun Jampani, Yael Pritch, Michael Rubinstein, Kfir Aberman
+    - Orgs: Google Research 
 
 2. [Orthogonal Adaptation for Modular Customization of Diffusion Models](https://ryanpo.com/ortha/)
     - Authors: Ryan Po1, Guandao Yang1, Kfir Aberman2, Gordon Wetzstein
