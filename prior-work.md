@@ -49,13 +49,13 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
     - [pdf](https://arxiv.org/pdf/2312.02246)
     - Comments: TODO
 
-[Go to top](./prior-work.md)
-
 ---
 
-1. [TODO](https://hyperdreambooth.github.io/)
+1. [Add more]()
     - Authors:
-    - Orgs: 
+    - Orgs:
+
+[Go to top](./prior-work.md)
 
 ## Tier 2: Victor's interest 💡
 
@@ -89,9 +89,37 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 ---
 
-1. [TODO](https://hyperdreambooth.github.io/)
+1. [Add more]()
     - Authors:
-    - Orgs: 
+    - Orgs:
+
+[Go to top](./prior-work.md)
+
+## Tier 3: Diffusion Models for Inverse Problems 🌟
+
+- [Image Super-Resolution via Iterative Refinement](https://arxiv.org/abs/2104.07636)
+    - Authors: Chitwan Saharia, Jonathan Ho, William Chan, Tim Salimans, David J. Fleet, Mohammad Norouzi
+    - Orgs: Google Research
+    - Domain: image super-resolution.
+
+- [Palette: Image-to-Image Diffusion Models](https://arxiv.org/abs/2111.05826)
+    - Authors: Chitwan Saharia, William Chan, Huiwen Chang, Chris A. Lee, Jonathan Ho, Tim Salimans, David J. Fleet, Mohammad Norouzi
+    - Orgs: Google Research
+    - Domain: inpainting, decompression.
+
+- [Hierarchical Integration Diffusion Model for Realistic Image Deblurring](https://arxiv.org/abs/2305.12966)
+    - Authors: Zheng Chen, Yulun Zhang, Ding Liu, Bin Xia, Jinjin Gu, Linghe Kong, Xin Yuan
+    - Orgs: Shanghai Jiao Tong University, ETH Zürich, Bytedance Inc, Tsinghua University,Shanghai AI Laboratory, The University of Sydney, Westlake University.
+    - Domain: image deblurring.
+    - Published: NeurIPS, 2023 (Spotlight)
+    - [Code](https://github.com/zhengchen1999/HI-Diff)
+        - [pretrained models: G-Drive](https://drive.google.com/drive/folders/1X3oos6dmtDDo9IqC6SK5RiujMYE6Y22q?usp=drive_link)
+
+---
+
+1. [Add more]()
+    - Authors:
+    - Orgs:
 
 [Go to top](./prior-work.md)
 
@@ -140,6 +168,13 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 1. [State of the Art on Diffusion Models for Visual Computing](https://arxiv.org/abs/2310.07204)
 
+---
+
+1. [Add more]()
+    - Authors:
+
+[Go to top](./prior-work.md)
+
 ## Tier U: Uncategorized 📥
 
 The following work hasn't been categorized, but it triggers an alarm among the keywords of interest:
@@ -150,3 +185,11 @@ The following work hasn't been categorized, but it triggers an alarm among the k
     - Authors: Hyungjin Chung, Jong Chul Ye, Peyman Milanfar, Mauricio Delbracio
     - [ICLR'24 submission](https://openreview.net/forum?id=ckzglrAMsh), [pdf](https://arxiv.org/pdf/2310.01110)
     - Comments: TODO
+
+---
+
+1. [Add more]()
+    - Authors:
+    - Orgs:
+
+[Go to top](./prior-work.md)
