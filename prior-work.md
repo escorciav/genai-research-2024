@@ -123,6 +123,24 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 [Go to top](./prior-work.md)
 
+## Tier 4: Textual Inversion 🚀
+
+1. [Dreaming to Distill: Data-free Knowledge Transfer via DeepInversion](https://arxiv.org/abs/1912.08795)
+    - Authors: Hongxu Yin, Pavlo Molchanov, Zhizhong Li, Jose M. Alvarez, Arun Mallya, Derek Hoiem, Niraj K. Jha, Jan Kautz
+    - Orgs: NVIDIA, Princeton University, University of Illinois at Urbana-Champaign
+    - [Code](https://github.com/NVlabs/DeepInversion)
+
+
+1. [DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation](https://dreambooth.github.io/)
+    - Authors: Nataniel Ruiz, Yuanzhen Li, Varun Jampani, Yael Pritch, Michael Rubinstein, Kfir Aberman
+    - Orgs: Google Research
+
+---
+
+1. [Add more]()
+    - Authors:
+    - Orgs:
+
 ## Tier H: Diffusion models get up to speed 🚀
 
 > 🚧 TODO: paste Medhi's papers, plus relevant tutorials & videos that Victor used.
