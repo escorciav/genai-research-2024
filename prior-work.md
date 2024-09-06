@@ -123,7 +123,13 @@ Conditional Variational Diffusion Models](https://arxiv.org/abs/2312.02246)
 
 [Go to top](./prior-work.md)
 
-## Tier 4: Textual Inversion 🚀
+## Tier 4: Textual Inversion ⚙️
+
+1. [CLIP-VQDiffusion: Langauge Free Training of Text To Image generation using CLIP and vector quantized diffusion model](https://arxiv.org/abs/2403.14944v1)
+    - Authors: Seungdae Han, Joohee Kim
+    - Orgs: INFINIQ
+    - [Code](https://github.com/INFINIQ-AI1/CLIPVQDiffusion)
+    - Comments: Relevant prior work [LAFITE](https://arxiv.org/abs/2111.13792), [CLIP-GEN](https://arxiv.org/abs/2203.00386)
 
 1. [Dreaming to Distill: Data-free Knowledge Transfer via DeepInversion](https://arxiv.org/abs/1912.08795)
     - Authors: Hongxu Yin, Pavlo Molchanov, Zhizhong Li, Jose M. Alvarez, Arun Mallya, Derek Hoiem, Niraj K. Jha, Jan Kautz
